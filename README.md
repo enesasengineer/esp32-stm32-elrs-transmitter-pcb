@@ -41,19 +41,6 @@ This project is currently in the **fabrication-ready prototype stage**. It is in
 
 ## System Concept
 
-Left Joystick  ─┐
-                ├──> STM32 Bluepill ──> control data / UART-style link
-Right Joystick ─┘
-                                      │
-                                      v
-                               ESP32 DevKit
-                                      │
-                                      v
-                              E28 2.4 GHz RF Module
-                                      │
-                                      v
-                              2.4 GHz Antenna
-
 The STM32 Bluepill can be used for joystick acquisition and low-level control processing. The ESP32 can be used for communication handling, system logic, or RF module control depending on firmware architecture.
 
 ## Main Hardware Blocks
@@ -215,4 +202,3 @@ Preferred 1A @ 12V DC
 
 The E28 RF module should be soldered carefully using flux and a fine soldering tip. The antenna area should remain clear of copper, components, and unnecessary routing according to the module placement strategy.
 
-* Hardware documentation for GitHub portfolio

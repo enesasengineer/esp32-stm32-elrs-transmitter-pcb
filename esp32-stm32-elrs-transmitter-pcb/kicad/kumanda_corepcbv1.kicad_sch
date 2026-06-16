@@ -1,0 +1,244 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "d58e67cd-7a00-484c-b462-614649b4ae72")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 213.36 24.13)
+		(size 39.37 39.37)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "124854d2-c113-4855-8c99-503137490262")
+		(property "Sheetname" "04_CONTROLS"
+			(at 213.36 23.4184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "04_CONTROLS.kicad_sch"
+			(at 213.36 64.0846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "kumanda_corepcbv1"
+				(path "/d58e67cd-7a00-484c-b462-614649b4ae72"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 151.13 25.4)
+		(size 43.18 38.1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "3bed28aa-4ab6-4005-9d57-328b59894775")
+		(property "Sheetname" "03_BLUEPILL_IO"
+			(at 151.13 24.6884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "03_BLUEPILL_IO.kicad_sch"
+			(at 151.13 64.0846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "kumanda_corepcbv1"
+				(path "/d58e67cd-7a00-484c-b462-614649b4ae72"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 26.67 77.47)
+		(size 41.91 34.29)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "6b70f8eb-0e06-446a-8839-d10769b0e96f")
+		(property "Sheetname" "05_DISPLAY_DEBUG"
+			(at 26.67 76.7584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "05_DISPLAY_DEBUG.kicad_sch"
+			(at 26.67 112.3446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "kumanda_corepcbv1"
+				(path "/d58e67cd-7a00-484c-b462-614649b4ae72"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 87.63 25.4)
+		(size 45.72 38.1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7f867803-dded-4bb3-9210-e7e3ef11fe12")
+		(property "Sheetname" "02_ESP32_E28_RF"
+			(at 87.63 24.6884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "02_ESP32_E28_RF.kicad_sch"
+			(at 87.63 64.0846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "kumanda_corepcbv1"
+				(path "/d58e67cd-7a00-484c-b462-614649b4ae72"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 27.94 26.67)
+		(size 39.37 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "9d5959e7-bce7-4455-b9cf-dc635fa7bf50")
+		(property "Sheetname" "01_POWER"
+			(at 27.94 25.9584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "01_POWER.kicad_sch"
+			(at 27.94 62.8146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "kumanda_corepcbv1"
+				(path "/d58e67cd-7a00-484c-b462-614649b4ae72"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
